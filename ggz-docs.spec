@@ -1,7 +1,7 @@
 Name:		ggz-docs
 Summary:	GGZ Gaming Zone Documentation
 Version:	0.0.14.1
-Release:	6
+Release:	7
 License:	GPL
 Group:		Games/Other
 URL:		https://ggzgamingzone.org/
@@ -30,8 +30,8 @@ Documentation for the GGZ Gaming Zone.
 
 %prep
 %setup -q
-%patch1 -p1 -b .direntry
-%patch2 -p1
+%patch 1 -p1 -b .direntry
+%patch 2 -p1
 autoreconf
 find . -name texinfo.tex -exec rm {} \;
 
